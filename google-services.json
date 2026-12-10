@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "22920738613",
+    "project_id": "assistivecommunicationsystem",
+    "storage_bucket": "assistivecommunicationsystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22920738613:android:230bc03fad2f53e3203e7c",
+        "android_client_info": {
+          "package_name": "com.assistive.communication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfd7Zuv4pmDro0654xTrFLrqJuB_eUtuw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
